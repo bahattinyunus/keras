@@ -131,3 +131,7 @@ e.g. the scalability and performance of JAX or the production ecosystem options 
 
 
 Read more in the [Keras 3 release announcement](https://keras.io/keras_3/).
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
